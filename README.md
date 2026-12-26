@@ -21,4 +21,4 @@ python smoke.py
 
 ## Documentation
 
-See [running instructions](docs/RUNNING.md) for data preparation, training, and evaluation, [benchmark protocols](docs/PROTOCOLS.md) for splits and scoring, and [third-party notices](THIRD_PARTY.md) for upstream terms.
+See [running instructions](docs/RUNNING.md) for data preparation, training, and evaluation and [benchmark protocols](docs/PROTOCOLS.md) for splits and scoring.
