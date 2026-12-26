@@ -1,0 +1,6 @@
+index,gt,gen
+0,pathogenic,Answer: pathogenic
+1,benign,Answer: benign
+2,pathogenic,Answer: benign
+3,benign,Answer: pathogenic
+4,pathogenic,Answer: pathogenic or benign

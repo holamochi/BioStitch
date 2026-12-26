@@ -1,0 +1,111 @@
+{
+  "vec": {
+    "repo": "wanglab/variant_effect_coding",
+    "fields": [
+      "ID",
+      "question",
+      "answer",
+      "reference_sequence",
+      "variant_sequence"
+    ],
+    "raw": {
+      "train": {
+        "rows": 48850,
+        "sha256": "4f1544ff62e2a3913aa08e87b36050a5cee6d0756527c1212082d8587b2e39e3"
+      },
+      "test": {
+        "rows": 1233,
+        "sha256": "b643d4e6d214545b429f1a3cefa7227e3056bda5c8acb7ff9f0f58a3996285c1"
+      }
+    },
+    "prepared": {
+      "train": {
+        "rows": 43964,
+        "sha256": "5670ff5f710e623bc2285170fbc06b02a3e65f51bfa775b7eb5eb43610c8da3b"
+      },
+      "val": {
+        "rows": 4886,
+        "sha256": "ea26f17776d58485881feea67d7441fcabf833a3edb653c8f2e922b30678324c"
+      },
+      "test": {
+        "rows": 1233,
+        "sha256": "75b6f987a5093a261c62f4d022b9cce5aa3932f6e1df6fc368187da2ca29d459"
+      }
+    },
+    "revision": "7684ab820d728fb5362328757079a1390a3f43bb"
+  },
+  "non_snv": {
+    "repo": "wanglab/variant_effect_non_snv",
+    "fields": [
+      "question",
+      "answer",
+      "reference_sequence",
+      "mutated_sequence",
+      "cleaned_pathogenicity"
+    ],
+    "raw": {
+      "train": {
+        "rows": 35215,
+        "sha256": "ce7386075301ad67b7b18d36123ffa79479860d4f25006fe90a15a32ea3ca6af"
+      },
+      "test": {
+        "rows": 873,
+        "sha256": "71883bd313fd5b09214166c12b63f6b9a9bcb638d25f6d284e3d2ec6a21d3d31"
+      }
+    },
+    "prepared": {
+      "train": {
+        "rows": 31694,
+        "sha256": "60c5fcfb2e513fb68e7a48aec75be12ec6c338ae22b2d4226171f96d6b8cc168"
+      },
+      "val": {
+        "rows": 3521,
+        "sha256": "4754dfb13bef5c7ad061067f965672e2a64bd59aa16b04d388d07455c45ae305"
+      },
+      "test": {
+        "rows": 873,
+        "sha256": "71883bd313fd5b09214166c12b63f6b9a9bcb638d25f6d284e3d2ec6a21d3d31"
+      }
+    },
+    "revision": "aeba75d031b8cb507b3962ab486aa22700afa31c"
+  },
+  "kegg": {
+    "repo": "wanglab/kegg",
+    "fields": [
+      "question",
+      "answer",
+      "reasoning",
+      "reference_sequence",
+      "variant_sequence"
+    ],
+    "raw": {
+      "train": {
+        "rows": 1159,
+        "sha256": "d8d392359add04322dc24907e4a0c850f0e7b501c002c226afb6e0b32b8121d5"
+      },
+      "val": {
+        "rows": 144,
+        "sha256": "397f7d9d7fa6d812b23dab27e91faa1c8856bf4ab739dba2b3ff61f16ab0a32f"
+      },
+      "test": {
+        "rows": 146,
+        "sha256": "6a2219770fc85da39c94944638d06bc3c5ce25169a4a590e39c54c1e6f97535a"
+      }
+    },
+    "prepared": {
+      "train": {
+        "rows": 1159,
+        "sha256": "d8d392359add04322dc24907e4a0c850f0e7b501c002c226afb6e0b32b8121d5"
+      },
+      "val": {
+        "rows": 144,
+        "sha256": "397f7d9d7fa6d812b23dab27e91faa1c8856bf4ab739dba2b3ff61f16ab0a32f"
+      },
+      "test": {
+        "rows": 146,
+        "sha256": "6a2219770fc85da39c94944638d06bc3c5ce25169a4a590e39c54c1e6f97535a"
+      }
+    },
+    "revision": "9f0ef941a362f0e308e11861ed82c36338e23586"
+  }
+}

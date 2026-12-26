@@ -1,0 +1,74 @@
+{
+  "vec-nt-1.7b": {
+    "epoch_zero_based": 5,
+    "step": 16488,
+    "selection": "last",
+    "tensors": 440,
+    "bytes": 220897292,
+    "shapes_sha256": "77188f89ee6a2b23e9ba0b3c6017e441e070623ef9fbd8ed8ad909a08bbdca7e",
+    "values_sha256": "84eed5839167af0c3d1dce949bbff2ed91439f64095f423d894ab93a14a3c70f"
+  },
+  "vec-nt-4b": {
+    "epoch_zero_based": 5,
+    "step": 16482,
+    "selection": "last",
+    "tensors": 552,
+    "bytes": 360397836,
+    "shapes_sha256": "8e5ec81a96f5f9b93ef662516109e52b93f2c318d23acaea614d236ddddf0940",
+    "values_sha256": "94f78dcca5f10f060bce44476856c4a111b0fbb37d90f8adf113e94a6e39bf62"
+  },
+  "non_snv-nt-1.7b": {
+    "epoch_zero_based": 5,
+    "step": 11886,
+    "selection": "last",
+    "tensors": 440,
+    "bytes": 220897292,
+    "shapes_sha256": "77188f89ee6a2b23e9ba0b3c6017e441e070623ef9fbd8ed8ad909a08bbdca7e",
+    "values_sha256": "c24a1757963e8d4fe4712d9bafaf96b985853d52004df3ee935a85536b2f77ce"
+  },
+  "non_snv-nt-4b": {
+    "epoch_zero_based": 5,
+    "step": 11886,
+    "selection": "last",
+    "tensors": 552,
+    "bytes": 360397836,
+    "shapes_sha256": "8e5ec81a96f5f9b93ef662516109e52b93f2c318d23acaea614d236ddddf0940",
+    "values_sha256": "95d34d5ca406afe4155553b22a75f0ca0f91718da8b76259aa5b7d92e15e58cf"
+  },
+  "kegg-nt-1.7b": {
+    "epoch_zero_based": 4,
+    "step": 720,
+    "selection": "best",
+    "tensors": 440,
+    "bytes": 220897292,
+    "shapes_sha256": "77188f89ee6a2b23e9ba0b3c6017e441e070623ef9fbd8ed8ad909a08bbdca7e",
+    "values_sha256": "9524f3ff66e364236e100eda2bce1b47b2e255cde189dbdade34e45a3e27a25c"
+  },
+  "kegg-nt-4b": {
+    "epoch_zero_based": 4,
+    "step": 720,
+    "selection": "best",
+    "tensors": 552,
+    "bytes": 360397836,
+    "shapes_sha256": "8e5ec81a96f5f9b93ef662516109e52b93f2c318d23acaea614d236ddddf0940",
+    "values_sha256": "8afdfe495c93a2dab39923b75c750200322332be95dd85415d903e88bd3db9e9"
+  },
+  "kegg-evo2-1.7b": {
+    "epoch_zero_based": 5,
+    "step": 864,
+    "selection": "best",
+    "tensors": 440,
+    "bytes": 242928140,
+    "shapes_sha256": "1d7f3655de1a1306022bdfc3207320b68d39c490ede5dbb385da5dee7f636082",
+    "values_sha256": "4bf79e6c67802ab399da3b6dab3501cfe6b4ffc6ec52524c0c625e13f84b48ee"
+  },
+  "kegg-evo2-4b": {
+    "epoch_zero_based": 4,
+    "step": 720,
+    "selection": "best",
+    "tensors": 552,
+    "bytes": 387933708,
+    "shapes_sha256": "627bb322f84490531cfefebe646ac28f20d334337f1f36c4b100ff086c9b8b6c",
+    "values_sha256": "3130562d30df757f7595d3d8542ed0500d0e49fac14f4c55e671ca0f88a46bf4"
+  }
+}

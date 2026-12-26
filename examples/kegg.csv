@@ -1,0 +1,5 @@
+index,gt,gen
+0,condition alpha,Answer: condition alpha
+1,condition beta,"Answer: condition alpha, condition beta"
+2,condition gamma,Answer: condition beta
+3,condition beta,Answer: condition beta (type A and B)
